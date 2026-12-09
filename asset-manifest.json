@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/YTS/static/css/main.c2b2bb26.css",
+    "main.js": "/YTS/static/js/main.177cc1ed.js",
+    "index.html": "/YTS/index.html",
+    "main.c2b2bb26.css.map": "/YTS/static/css/main.c2b2bb26.css.map",
+    "main.177cc1ed.js.map": "/YTS/static/js/main.177cc1ed.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2b2bb26.css",
+    "static/js/main.177cc1ed.js"
+  ]
+}
